@@ -9,7 +9,7 @@
 
 <p>Télécharger, compresser, convertir, découper, monter et partager vos vidéos :<br>tout se fait sur votre ordinateur, depuis un seul logiciel.</p>
 
-<a href="https://github.com/BabyGaz/OneRing/releases/latest"><img src="assets/bouton-telecharger.svg" alt="Télécharger la dernière version de OneRing" height="56"></a>
+<a href="https://github.com/BabyGaz/OneRing/releases/latest/download/OneRing-Setup.exe"><img src="assets/bouton-telecharger.svg" alt="Télécharger la dernière version de OneRing" height="56"></a>
 
 <p><sub>Windows 10 et 11 · 64 bits</sub></p>
 
@@ -70,7 +70,7 @@ Même avec Peer to peer, vos fichiers passent directement de votre ordinateur à
 
 ## Installer
 
-1. Cliquez sur **Télécharger la dernière version de OneRing**, puis sur le fichier `OneRing-Setup`.
+1. Cliquez sur **Télécharger la dernière version de OneRing** : le téléchargement de `OneRing-Setup.exe` démarre tout de suite.
 2. Ouvrez-le. Si Windows affiche « Windows a protégé votre ordinateur », cliquez sur **Informations complémentaires**, puis **Exécuter quand même**.
 3. C’est tout. OneRing se met ensuite à jour tout seul.
 

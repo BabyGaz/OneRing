@@ -15,10 +15,7 @@
 
 <br>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/accueil-sombre.png">
-  <img src="assets/accueil-clair.png" alt="L’accueil de OneRing" width="100%">
-</picture>
+<img src="assets/banniere.png" alt="OneRing, un logiciel pour les gouverner tous" width="100%">
 
 </div>
 

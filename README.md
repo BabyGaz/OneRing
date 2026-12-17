@@ -9,8 +9,6 @@
 
 <p>Télécharger, compresser, convertir, découper, monter et partager vos vidéos :<br>tout se fait sur votre ordinateur, depuis un seul logiciel.</p>
 
-<a href="https://github.com/BabyGaz/OneRing/releases/latest/download/OneRing-Setup.exe"><img src="assets/bouton-telecharger.svg" alt="Télécharger la dernière version de OneRing" height="56"></a>
-
 <p><sub>Windows 10 et 11 · 64 bits</sub></p>
 
 <p><a href="https://www.tiktok.com/@oneringsoftware"><img src="assets/tiktok.svg" alt="OneRing sur TikTok" height="22"></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://x.com/OneRingsoftware"><img src="assets/x.svg" alt="OneRing sur X" height="22"></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.youtube.com/@OneRingSoftware"><img src="assets/youtube.svg" alt="OneRing sur YouTube" height="22"></a></p>
@@ -66,18 +64,6 @@ Glissez un logo de votre banque d’incrustations sur la vidéo, ajoutez-lui une
 OneRing fonctionne entièrement en local. Vos vidéos, vos montages et vos fichiers sont traités sur votre ordinateur, avec votre carte graphique quand c’est possible, et ne sont envoyés nulle part : pas de serveur, pas de cloud, pas de compte à créer. Personne d’autre que vous n’y a accès, pas même nous.
 
 Même avec Peer to peer, vos fichiers passent directement de votre ordinateur à celui de la personne qui reçoit le lien, sans être stockés en chemin. Et vos originaux ne sont jamais modifiés.
-
-## Installer
-
-1. Cliquez sur **Télécharger la dernière version de OneRing** : le téléchargement de `OneRing-Setup.exe` démarre tout de suite.
-2. Ouvrez-le. Si Windows affiche « Windows a protégé votre ordinateur », cliquez sur **Informations complémentaires**, puis **Exécuter quand même**.
-3. C’est tout. OneRing se met ensuite à jour tout seul.
-
-## Essai et licence
-
-OneRing est gratuit pendant 30 jours, avec tous les outils. Ensuite, une licence à vie coûte **9,99 €**, payée une seule fois, utilisable sur deux ordinateurs.
-
-[Acheter OneRing](https://buy.polar.sh/polar_cl_jg4CMO6wnQsw5Ce3K6ZbThSsCP6JmLcLj44j21TF3E3) · La clé arrive par e-mail juste après l’achat. Collez-la dans **Réglages › Licence**.
 
 ## Un problème ?
 

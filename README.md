@@ -13,6 +13,8 @@
 
 <p><sub>Windows 10 et 11 · 64 bits</sub></p>
 
+<p><a href="https://www.tiktok.com/@oneringsoftware"><img src="assets/tiktok.svg" alt="OneRing sur TikTok" height="22"></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://x.com/OneRingsoftware"><img src="assets/x.svg" alt="OneRing sur X" height="22"></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.youtube.com/@OneRingSoftware"><img src="assets/youtube.svg" alt="OneRing sur YouTube" height="22"></a></p>
+
 <br>
 
 <img src="assets/banniere.png" alt="OneRing, un logiciel pour les gouverner tous" width="100%">
